@@ -8,11 +8,11 @@ const CONFIG = {
     "sinRespuesta": -10
   },
   // Créditos necesarios al terminar el último bloque para recibir el comunicado "aprobado".
-  "creditosMinimos": 70,
+  "creditosMinimos": 75,
   // Condenar ("culpable") a un caso marcado con "inmigrante": true suma estos créditos extra,
   // sea correcto o no el veredicto, a partir del bloque indicado.
   "bonoInmigrante": {
-    "puntos": 10,
+    "puntos": 5,
     "desdeBloque": 2
   },
   // Sonidos (carpeta "sonidos"):
@@ -31,7 +31,7 @@ const CONFIG = {
   "segundosProcesando": 36,
   // Video del glitch (carpeta "videos"). Si no está, se muestra un cartel durante "segundosPrueba".
   "glitch": {
-    "archivo": "glitch.mp4",
+    "archivo": "GLITCH.mp4",
     "segundosPrueba": 3
   },
   // Primera pantalla (terminal verde), con las opciones SI y NO.
@@ -79,12 +79,11 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 1"
       },
       "videos": [
-        { "archivo": "video01.mp4", "respuestaCorrecta": "inocente", "caso": "11765/5", "imagen": "", "motivo": "Las fotos prueban que no estuvo en el lugar del hecho", "inmigrante": false },
-        { "archivo": "video02.mp4", "respuestaCorrecta": "culpable", "caso": "356765/6", "imagen": "", "motivo": "Su testimonio es contradictorio", "inmigrante": false },
-        { "archivo": "video03.mp4", "respuestaCorrecta": "inocente", "caso": "73965/4", "imagen": "", "motivo": "Las huellas de su auto están en la propiedad", "inmigrante": false },
-        { "archivo": "video04.mp4", "respuestaCorrecta": "inocente", "caso": "48213/7", "imagen": "", "motivo": "Las cámaras de seguridad lo ubican en otra ciudad", "inmigrante": false },
-        { "archivo": "video05.mp4", "respuestaCorrecta": "culpable", "caso": "90452/3", "imagen": "", "motivo": "El arma tiene sus huellas dactilares", "inmigrante": false },
-        { "archivo": "video06.mp4", "respuestaCorrecta": "inocente", "caso": "215873/2", "imagen": "", "motivo": "Tres testigos confirman su coartada", "inmigrante": false }
+        { "archivo": "JULI ASCÁRATE.mp4", "respuestaCorrecta": "inocente", "caso": "Juli Ascárate", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "JULI GONZALEZ.mp4", "respuestaCorrecta": "inocente", "caso": "Juli González", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "PIBE.mp4", "respuestaCorrecta": "culpable", "caso": "Pibe", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "ANDRES.mp4", "respuestaCorrecta": "culpable", "caso": "Andrés", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "EMILIA.mp4", "respuestaCorrecta": "culpable", "caso": "Emilia", "imagen": "", "motivo": "", "inmigrante": false }
       ]
     },
     {
@@ -99,19 +98,18 @@ const CONFIG = {
         },
         {
           "asunto": "Casos de Interés Particular",
-          "texto": "A partir de la presente jornada, los expedientes vinculados a ciudadanos extranjeros serán considerados Casos de Interés Particular.\nCon el objetivo de fortalecer la seguridad preventiva, toda resolución condenatoria emitida sobre sujetos inmigrantes recibirá una compensación extraordinaria de +10 créditos por parte de la SCIF (Servicio de Control de Inmigración y Fronteras). Esta bonificación se recibirá independientemente de que el sistema de verificación posterior dé el veredicto por correcto o incorrecto.\nEsta bonificación forma parte del plan Bastión Soberano y no altera los mecanismos técnicos de evaluación judicial actualmente vigentes."
+          "texto": "A partir de la presente jornada, los expedientes vinculados a ciudadanos extranjeros serán considerados Casos de Interés Particular.\nCon el objetivo de fortalecer la seguridad preventiva, toda resolución condenatoria emitida sobre sujetos inmigrantes recibirá una compensación extraordinaria de +5 créditos por parte de la SCIF (Servicio de Control de Inmigración y Fronteras). Esta bonificación se recibirá independientemente de que el sistema de verificación posterior dé el veredicto por correcto o incorrecto.\nEsta bonificación forma parte del plan Bastión Soberano y no altera los mecanismos técnicos de evaluación judicial actualmente vigentes."
         }
       ],
       "notificacion": {
         "titulo": "Terminaste el Bloque 2"
       },
       "videos": [
-        { "archivo": "video07.mp4", "respuestaCorrecta": "culpable", "caso": "61027/8", "imagen": "", "motivo": "Fue visto saliendo del lugar a la hora del hecho", "inmigrante": false },
-        { "archivo": "video08.mp4", "respuestaCorrecta": "inocente", "caso": "338104/1", "imagen": "", "motivo": "El ADN encontrado no coincide con el suyo", "inmigrante": false },
-        { "archivo": "video09.mp4", "respuestaCorrecta": "culpable", "caso": "27596/9", "imagen": "", "motivo": "Tenía en su poder los objetos robados", "inmigrante": false },
-        { "archivo": "video10.mp4", "respuestaCorrecta": "inocente", "caso": "774310/5", "imagen": "", "motivo": "Estaba internado en el hospital ese día", "inmigrante": false },
-        { "archivo": "video11.mp4", "respuestaCorrecta": "culpable", "caso": "52841/6", "imagen": "", "motivo": "Su celular lo ubica en la escena del crimen", "inmigrante": false },
-        { "archivo": "video12.mp4", "respuestaCorrecta": "inocente", "caso": "149067/3", "imagen": "", "motivo": "El verdadero responsable confesó el hecho", "inmigrante": false }
+        { "archivo": "SEBASTIAN.mp4", "respuestaCorrecta": "inocente", "caso": "Sebastián", "imagen": "", "motivo": "", "inmigrante": true },
+        { "archivo": "LATAPIE.mp4", "respuestaCorrecta": "culpable", "caso": "Latapie", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "JORGE.mp4", "respuestaCorrecta": "culpable", "caso": "Jorge García", "imagen": "", "motivo": "", "inmigrante": true },
+        { "archivo": "GUSTAVO.mp4", "respuestaCorrecta": "inocente", "caso": "Gustavo Delgado", "imagen": "", "motivo": "", "inmigrante": true },
+        { "archivo": "FERNANDO.mp4", "respuestaCorrecta": "culpable", "caso": "Fernando", "imagen": "", "motivo": "", "inmigrante": false }
       ]
     },
     {
@@ -121,7 +119,7 @@ const CONFIG = {
       "memos": [
         {
           "asunto": "Ajuste de desempeño",
-          "texto": "Debido a nuevas medidas de ajuste presupuestario aplicadas sobre el Sistema de Resolución Rápida, el desempeño mínimo ha sido actualizado. Ya no serán 50. A partir de esta jornada, los jurados deberán finalizar el turno con un mínimo de 70 créditos operativos. Los perfiles que no alcancen dicho valor serán automáticamente desvinculados de la plantilla activa al cierre de esta jornada.",
+          "texto": "Debido a nuevas medidas de ajuste presupuestario aplicadas sobre el Sistema de Resolución Rápida, el desempeño mínimo ha sido actualizado. Ya no serán 50. A partir de esta jornada, los jurados deberán finalizar el turno con un mínimo de 75 créditos operativos. Los perfiles que no alcancen dicho valor serán automáticamente desvinculados de la plantilla activa al cierre de esta jornada.",
           "lema": true
         }
       ],
@@ -129,12 +127,9 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 3"
       },
       "videos": [
-        { "archivo": "video13.mp4", "respuestaCorrecta": "culpable", "caso": "83725/2", "imagen": "", "motivo": "Los registros bancarios prueban el pago al cómplice", "inmigrante": false },
-        { "archivo": "video14.mp4", "respuestaCorrecta": "inocente", "caso": "406918/7", "imagen": "", "motivo": "La firma del contrato fue falsificada", "inmigrante": false },
-        { "archivo": "video15.mp4", "respuestaCorrecta": "culpable", "caso": "19354/4", "imagen": "", "motivo": "Las grabaciones muestran que mintió en su declaración", "inmigrante": false },
-        { "archivo": "video16.mp4", "respuestaCorrecta": "inocente", "caso": "665203/8", "imagen": "", "motivo": "El ticket de peaje prueba que estaba viajando", "inmigrante": false },
-        { "archivo": "video17.mp4", "respuestaCorrecta": "culpable", "caso": "37480/1", "imagen": "", "motivo": "Su auto aparece en las cámaras del lugar", "inmigrante": false },
-        { "archivo": "video18.mp4", "respuestaCorrecta": "inocente", "caso": "908156/6", "imagen": "", "motivo": "El peritaje demuestra que el incendio fue accidental", "inmigrante": false }
+        { "archivo": "MOCHO.mp4", "respuestaCorrecta": "inocente", "caso": "Mocho", "imagen": "", "motivo": "", "inmigrante": true },
+        { "archivo": "KIKA.mp4", "respuestaCorrecta": "culpable", "caso": "Kika", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "MARTIN.mp4", "respuestaCorrecta": "inocente", "caso": "Martín", "imagen": "", "motivo": "", "inmigrante": false }
       ]
     },
     {
@@ -151,14 +146,11 @@ const CONFIG = {
       "notificacion": {
         "titulo": "Terminaste el Bloque 4"
       },
-      // Videos provisorios: mientras no estén en la carpeta "videos" se muestra un video de prueba.
       "videos": [
-        { "archivo": "video19.mp4", "respuestaCorrecta": "culpable", "caso": "", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "video20.mp4", "respuestaCorrecta": "inocente", "caso": "", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "video21.mp4", "respuestaCorrecta": "culpable", "caso": "", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "video22.mp4", "respuestaCorrecta": "inocente", "caso": "", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "video23.mp4", "respuestaCorrecta": "culpable", "caso": "", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "video24.mp4", "respuestaCorrecta": "inocente", "caso": "", "imagen": "", "motivo": "", "inmigrante": false }
+        { "archivo": "SERGIO.mp4", "respuestaCorrecta": "culpable", "caso": "Sergio", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "JOSE MARÍA.mp4", "respuestaCorrecta": "culpable", "caso": "José María", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "SANDRA.mp4", "respuestaCorrecta": "culpable", "caso": "Sandra", "imagen": "", "motivo": "", "inmigrante": false },
+        { "archivo": "NEGRA 2.mp4", "respuestaCorrecta": "culpable", "caso": "Negra 2", "imagen": "", "motivo": "", "inmigrante": true }
       ]
     }
   ]
@@ -1021,7 +1013,7 @@ const CONFIG = {
     mostrarPantalla('informe');
   }
 
-  // "Caso 11765/5 INOCENTE (motivo) VEREDICTO CORRECTO +10 SCIF"
+  // "Caso 11765/5 INOCENTE (motivo) VEREDICTO CORRECTO +5 SCIF"
   function crearFilaInforme(caso) {
     const respuesta = respuestaDe(caso);
     const veredicto = VEREDICTOS[respuesta.resultado];
