@@ -663,14 +663,13 @@ const CONFIG = {
       cuadro.append(sello);
     }
 
-    const nombre = document.createElement('b');
-    nombre.textContent = caso.nombre;
+    // Sin el nombre del caso: en la cuadrícula no se revela quién es.
     const accion = document.createElement('span');
     accion.className = 'miniatura-accion';
     accion.textContent = visto ? 'Bloqueado' : 'Ver video ►';
     const pie = document.createElement('span');
     pie.className = 'miniatura-pie';
-    pie.append(nombre, accion);
+    pie.append(accion);
 
     boton.append(cuadro, pie);
     boton.addEventListener('click', () => elegirCaso(caso));
@@ -1006,7 +1005,9 @@ const CONFIG = {
 
     $('informe-titulo').textContent = reemplazar(notificacion.titulo) || `Terminaste el ${bloque.nombre}`;
     $('informe-lista').replaceChildren(...casosDelBloque(estado.bloque).map(crearFilaInforme));
+    // El total de créditos solo se muestra al terminar el último bloque.
     $('informe-creditos').textContent = formatearCreditos(estado.puntaje);
+    $('informe-creditos').parentElement.hidden = estado.bloque !== config.bloques.length - 1;
     const mensaje = $('informe-mensaje');
     mensaje.textContent = reemplazar(notificacion.mensaje);
     mensaje.hidden = mensaje.textContent === '';
@@ -1036,9 +1037,9 @@ const CONFIG = {
 
     const etiqueta = document.createElement('span');
     etiqueta.className = `informe-veredicto ${veredicto.clase}`;
-    etiqueta.textContent = respuesta.resultado === 'error'
-      ? `${veredicto.texto} ${formatearPuntos(config.puntos.error)} créditos`
-      : veredicto.texto;
+    etiqueta.textContent = respuesta.resultado === 'sinRespuesta'
+      ? veredicto.texto
+      : `${veredicto.texto} ${formatearPuntos(config.puntos[respuesta.resultado])} créditos`;
     texto.append(' ', etiqueta);
 
     if (respuesta.bono > 0) {
