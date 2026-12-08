@@ -172,10 +172,9 @@ const CONFIG = {
   const FASES_CON_MUSICA = ['inicio', 'memo'];
   // Desde cuántos segundos restantes la cuenta de la selección se pone en rojo.
   const SEGUNDOS_URGENCIA_SELECCION = 3;
-  // Segundo del video que se usa como miniatura cuando el caso no tiene imagen.
-  const SEGUNDO_MINIATURA = 1;
-  // Segundo del video que se usa como foto en el informe (ya se ve al actor, pasada la placa inicial).
-  const SEGUNDO_FOTO_INFORME = 10;
+  // Segundo del video que se usa como foto del caso (cuadrícula e informe) cuando no tiene imagen.
+  // A esa altura ya pasó la placa inicial y se ve al actor.
+  const SEGUNDO_MINIATURA = 10;
   // Desde cuántos segundos restantes el reloj se pone en rojo.
   const SEGUNDOS_URGENCIA = 10;
   const RESPUESTAS_VALIDAS = ['culpable', 'inocente'];
@@ -542,9 +541,8 @@ const CONFIG = {
 
   // ---------- Imágenes de los casos ----------
 
-  // La imagen configurada del caso o, si no tiene (o no se encuentra), un cuadro del propio video
-  // en el segundo indicado.
-  function crearImagenCaso(caso, clase, segundo = SEGUNDO_MINIATURA) {
+  // La imagen configurada del caso o, si no tiene (o no se encuentra), un cuadro del propio video.
+  function crearImagenCaso(caso, clase) {
     const marco = document.createElement('span');
     marco.className = clase;
 
@@ -563,7 +561,7 @@ const CONFIG = {
       cuadro.preload = 'metadata';
       cuadro.setAttribute('playsinline', '');
       cuadro.addEventListener('error', sinImagen, { once: true });
-      cuadro.src = `${rutaVideo(caso)}#t=${segundo}`;
+      cuadro.src = `${rutaVideo(caso)}#t=${SEGUNDO_MINIATURA}`;
       marco.replaceChildren(cuadro);
     };
 
@@ -1055,7 +1053,7 @@ const CONFIG = {
 
     const fila = document.createElement('li');
     fila.className = 'informe-fila';
-    fila.append(crearImagenCaso(caso, 'informe-foto', SEGUNDO_FOTO_INFORME), texto);
+    fila.append(crearImagenCaso(caso, 'informe-foto'), texto);
     return fila;
   }
 
