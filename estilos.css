@@ -1025,8 +1025,8 @@ p {
 /* Marco hundido */
 .informe-foto {
   flex: none;
-  width: 42px;
-  height: 42px;
+  width: 64px;
+  height: 64px;
   border: 2px solid;
   border-color: #7b7b7b #fff #fff #7b7b7b;
   background: #000;

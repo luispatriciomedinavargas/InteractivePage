@@ -174,6 +174,8 @@ const CONFIG = {
   const SEGUNDOS_URGENCIA_SELECCION = 3;
   // Segundo del video que se usa como miniatura cuando el caso no tiene imagen.
   const SEGUNDO_MINIATURA = 1;
+  // Segundo del video que se usa como foto en el informe (ya se ve al actor, pasada la placa inicial).
+  const SEGUNDO_FOTO_INFORME = 10;
   // Desde cuántos segundos restantes el reloj se pone en rojo.
   const SEGUNDOS_URGENCIA = 10;
   const RESPUESTAS_VALIDAS = ['culpable', 'inocente'];
@@ -540,8 +542,9 @@ const CONFIG = {
 
   // ---------- Imágenes de los casos ----------
 
-  // La imagen configurada del caso o, si no tiene (o no se encuentra), un cuadro del propio video.
-  function crearImagenCaso(caso, clase) {
+  // La imagen configurada del caso o, si no tiene (o no se encuentra), un cuadro del propio video
+  // en el segundo indicado.
+  function crearImagenCaso(caso, clase, segundo = SEGUNDO_MINIATURA) {
     const marco = document.createElement('span');
     marco.className = clase;
 
@@ -560,7 +563,7 @@ const CONFIG = {
       cuadro.preload = 'metadata';
       cuadro.setAttribute('playsinline', '');
       cuadro.addEventListener('error', sinImagen, { once: true });
-      cuadro.src = `${rutaVideo(caso)}#t=${SEGUNDO_MINIATURA}`;
+      cuadro.src = `${rutaVideo(caso)}#t=${segundo}`;
       marco.replaceChildren(cuadro);
     };
 
@@ -1015,12 +1018,13 @@ const CONFIG = {
   }
 
   // "Caso 11765/5 INOCENTE (motivo) VEREDICTO CORRECTO +5 SCIF"
-  function crearFilaInforme(caso) {
+  // Los casos se numeran dentro de cada bloque (Caso 1, Caso 2...), sin el nombre del actor.
+  function crearFilaInforme(caso, indice) {
     const respuesta = respuestaDe(caso);
     const veredicto = VEREDICTOS[respuesta.resultado];
 
     const nombre = document.createElement('b');
-    nombre.textContent = caso.nombre;
+    nombre.textContent = `Caso ${indice + 1}`;
     const resolucion = document.createElement('span');
     resolucion.className = 'informe-resolucion';
     resolucion.textContent = caso.respuestaCorrecta;
@@ -1051,7 +1055,7 @@ const CONFIG = {
 
     const fila = document.createElement('li');
     fila.className = 'informe-fila';
-    fila.append(crearImagenCaso(caso, 'informe-foto'), texto);
+    fila.append(crearImagenCaso(caso, 'informe-foto', SEGUNDO_FOTO_INFORME), texto);
     return fila;
   }
 
