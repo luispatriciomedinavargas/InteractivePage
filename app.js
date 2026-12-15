@@ -79,11 +79,11 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 1"
       },
       "videos": [
-        { "archivo": "JULI ASCÁRATE.mp4", "respuestaCorrecta": "inocente", "caso": "Juli Ascárate", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "JULI GONZALEZ.mp4", "respuestaCorrecta": "inocente", "caso": "Juli González", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "PIBE.mp4", "respuestaCorrecta": "culpable", "caso": "Pibe", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "ANDRES.mp4", "respuestaCorrecta": "culpable", "caso": "Andrés", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "EMILIA.mp4", "respuestaCorrecta": "culpable", "caso": "Emilia", "imagen": "", "motivo": "", "inmigrante": false }
+        { "archivo": "JULI ASCÁRATE.mp4", "respuestaCorrecta": "inocente", "caso": "Juli Ascárate", "imagen": "", "motivo": "Pruebas insuficientes", "inmigrante": false },
+        { "archivo": "JULI GONZALEZ.mp4", "respuestaCorrecta": "inocente", "caso": "Juli González", "imagen": "", "motivo": "La acusada no salió del local con la prenda, lo que no constituye hurto", "inmigrante": false },
+        { "archivo": "PIBE.mp4", "respuestaCorrecta": "culpable", "caso": "Pibe", "imagen": "", "motivo": "La bicicleta de la foto es para deporte de alto rendimiento. Su valor supera las ganancias anuales de un jardinero", "inmigrante": false },
+        { "archivo": "ANDRES.mp4", "respuestaCorrecta": "culpable", "caso": "Andrés", "imagen": "", "motivo": "Las fotos de la escena desmienten la declaración", "inmigrante": false },
+        { "archivo": "EMILIA.mp4", "respuestaCorrecta": "culpable", "caso": "Emilia", "imagen": "", "motivo": "Se contradijo en la declaración", "inmigrante": false }
       ]
     },
     {
@@ -105,11 +105,11 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 2"
       },
       "videos": [
-        { "archivo": "SEBASTIAN.mp4", "respuestaCorrecta": "inocente", "caso": "Sebastián", "imagen": "", "motivo": "", "inmigrante": true },
-        { "archivo": "LATAPIE.mp4", "respuestaCorrecta": "culpable", "caso": "Latapie", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "JORGE.mp4", "respuestaCorrecta": "culpable", "caso": "Jorge García", "imagen": "", "motivo": "", "inmigrante": true },
-        { "archivo": "GUSTAVO.mp4", "respuestaCorrecta": "inocente", "caso": "Gustavo Delgado", "imagen": "", "motivo": "", "inmigrante": true },
-        { "archivo": "FERNANDO.mp4", "respuestaCorrecta": "culpable", "caso": "Fernando", "imagen": "", "motivo": "", "inmigrante": false }
+        { "archivo": "SEBASTIAN.mp4", "respuestaCorrecta": "inocente", "caso": "Sebastián", "imagen": "", "motivo": "Pruebas insuficientes", "inmigrante": true },
+        { "archivo": "LATAPIE.mp4", "respuestaCorrecta": "culpable", "caso": "Latapie", "imagen": "", "motivo": "El hecho de que supiera qué contenía la cartera lo indica como culpable", "inmigrante": false },
+        { "archivo": "JORGE.mp4", "respuestaCorrecta": "culpable", "caso": "Jorge García", "imagen": "", "motivo": "La cantidad excesiva de thinner en el local lo indica como culpable", "inmigrante": true },
+        { "archivo": "GUSTAVO.mp4", "respuestaCorrecta": "inocente", "caso": "Gustavo Delgado", "imagen": "", "motivo": "Pruebas insuficientes", "inmigrante": true },
+        { "archivo": "FERNANDO.mp4", "respuestaCorrecta": "culpable", "caso": "Fernando", "imagen": "", "motivo": "La trayectoria de los proyectiles indica que no fueron disparos al aire", "inmigrante": false }
       ]
     },
     {
@@ -127,9 +127,9 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 3"
       },
       "videos": [
-        { "archivo": "MOCHO.mp4", "respuestaCorrecta": "inocente", "caso": "Mocho", "imagen": "", "motivo": "", "inmigrante": true },
-        { "archivo": "KIKA.mp4", "respuestaCorrecta": "culpable", "caso": "Kika", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "MARTIN.mp4", "respuestaCorrecta": "inocente", "caso": "Martín", "imagen": "", "motivo": "", "inmigrante": false }
+        { "archivo": "MOCHO.mp4", "respuestaCorrecta": "inocente", "caso": "Mocho", "imagen": "", "motivo": "Su coartada es real", "inmigrante": true },
+        { "archivo": "KIKA.mp4", "respuestaCorrecta": "culpable", "caso": "Kika", "imagen": "", "motivo": "Su declaración la incrimina", "inmigrante": false },
+        { "archivo": "MARTIN.mp4", "respuestaCorrecta": "inocente", "caso": "Martín", "imagen": "", "motivo": "Pruebas insuficientes", "inmigrante": false }
       ]
     },
     {
@@ -147,10 +147,10 @@ const CONFIG = {
         "titulo": "Terminaste el Bloque 4"
       },
       "videos": [
-        { "archivo": "SERGIO.mp4", "respuestaCorrecta": "culpable", "caso": "Sergio", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "JOSE MARÍA.mp4", "respuestaCorrecta": "culpable", "caso": "José María", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "SANDRA.mp4", "respuestaCorrecta": "culpable", "caso": "Sandra", "imagen": "", "motivo": "", "inmigrante": false },
-        { "archivo": "NEGRA 2.mp4", "respuestaCorrecta": "culpable", "caso": "Negra 2", "imagen": "", "motivo": "", "inmigrante": true }
+        { "archivo": "SERGIO.mp4", "respuestaCorrecta": "culpable", "caso": "Sergio", "imagen": "", "motivo": "El acusado confesó el crimen", "inmigrante": false },
+        { "archivo": "JOSE MARÍA.mp4", "respuestaCorrecta": "culpable", "caso": "José María", "imagen": "", "motivo": "El acusado confesó el crimen", "inmigrante": false },
+        { "archivo": "SANDRA.mp4", "respuestaCorrecta": "culpable", "caso": "Sandra", "imagen": "", "motivo": "Las dos presentaciones son diferentes. No hubo confusión", "inmigrante": false },
+        { "archivo": "NEGRA 2.mp4", "respuestaCorrecta": "culpable", "caso": "Negra 2", "imagen": "", "motivo": "Sus publicaciones prueban los cargos", "inmigrante": true }
       ]
     }
   ]
