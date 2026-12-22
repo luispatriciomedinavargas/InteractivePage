@@ -63,6 +63,7 @@ const CONFIG = {
   //           "lema": true agrega "Justicia rápida y eficiente para todos".
   //           "glitch": true muestra el glitch al tocar "Siguiente".
   //  "glitchTrasVideos": muestra el glitch después de ver esa cantidad de videos del bloque.
+  //  "glitchArchivo": video del glitch de este bloque (carpeta "videos"); si no está, se usa el de "glitch".
   //  "inmigrante": true en un video lo marca como Caso de Interés Particular (ver "bonoInmigrante").
   "bloques": [
     {
@@ -90,6 +91,7 @@ const CONFIG = {
       "nombre": "Bloque 2",
       "segundosParaDecidir": 60,
       "glitchTrasVideos": 3,
+      "glitchArchivo": "GLITCH 01.mp4",
       "memos": [
         {
           "asunto": "Ajuste de tiempos",
@@ -116,6 +118,7 @@ const CONFIG = {
       "nombre": "Bloque 3",
       "segundosParaDecidir": 60,
       "glitchTrasVideos": 1,
+      "glitchArchivo": "GLITCH 02.mp4",
       "memos": [
         {
           "asunto": "Ajuste de desempeño",
@@ -135,6 +138,7 @@ const CONFIG = {
     {
       "nombre": "Bloque 4",
       "segundosParaDecidir": 60,
+      "glitchArchivo": "GLITCH 03.mp4",
       "memos": [
         {
           "asunto": "Optimización de recursos",
@@ -778,7 +782,7 @@ const CONFIG = {
 
   // ---------- Glitch ----------
 
-  // Reproduce el video del glitch y después sigue con "alTerminar".
+  // Reproduce el video del glitch del bloque actual (o el general) y después sigue con "alTerminar".
   // Si el video no está, muestra un cartel durante unos segundos.
   function mostrarGlitch(alTerminar) {
     descargarVideo();
@@ -787,7 +791,8 @@ const CONFIG = {
     videoGlitch.hidden = false;
     mostrarPantalla('glitch');
 
-    const archivo = config.glitch && config.glitch.archivo;
+    const bloque = config.bloques[estado.bloque];
+    const archivo = (bloque && bloque.glitchArchivo) || (config.glitch && config.glitch.archivo);
     if (!archivo) {
       glitchDePrueba();
       return;
